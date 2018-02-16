@@ -4,12 +4,12 @@ Welcome to our wiki page! Here you can read more about Freya server emulator.
 
 ### Getting started
 
-* [Building and installing](https://bitbucket.org/ubis/freya/wiki/Building%20and%20installing)
-* [Restoring database](https://bitbucket.org/ubis/freya/wiki/Restoring%20database)
-* [Configuration](https://bitbucket.org/ubis/freya/wiki/Configuration)
+* [Building and installing](https://github.com/ubis/Freya/wiki/Building-and-installing)
+* [Restoring database](https://github.com/ubis/Freya/wiki/Restoring-database)
+* [Configuration](https://github.com/ubis/Freya/wiki/Configuration)
 
 ### Information
 
-* [About Freya](https://bitbucket.org/ubis/freya/wiki/About%20Freya)
-* [Features](https://bitbucket.org/ubis/freya/wiki/Features)
-* [FAQ](https://bitbucket.org/ubis/freya/wiki/FAQ)
+* [About Freya](https://github.com/ubis/Freya/wiki/About-Freya)
+* [Features](https://github.com/ubis/Freya/wiki/Features)
+* [FAQ](https://github.com/ubis/Freya/wiki/FAQ)
