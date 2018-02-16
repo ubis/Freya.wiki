@@ -2,11 +2,9 @@
 
 ---
 
-[TOC]
-
 ### 0. Requirements
 
-* Compiled server binaries and a working MariaDB database server (if you do not have at least one yet, please go back to [Building and installing](https://bitbucket.org/ubis/freya/wiki/Building%20and%20installing) page.
+* Compiled server binaries and a working MariaDB database server (if you do not have at least one yet, please go back to [Building and installing](https://github.com/ubis/Freya/wiki/Building-and-installing) page.
 * Text editor(Notepad++ recommended, although Wordpad and Notepad should work aswell, on Windows).
 
 ---
