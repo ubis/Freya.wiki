@@ -1,7 +1,5 @@
 # Features
 
-[TOC]
-
 ## LoginServer
 * Client version check when logging in
 * User login authentication
