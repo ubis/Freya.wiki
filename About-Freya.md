@@ -2,8 +2,6 @@
 
 ---
 
-[TOC]
-
 ### History
 
 After Minerva (an open-source CABAL MMORPG emulator, RZ threads [here](http://forum.ragezone.com/f458/minerva-emulator-dignity-team-official-1099544/) and [here](http://forum.ragezone.com/f458/dignity-team-minerva-updated-1099216/)) development has been discontinued, nothing else pretty much happened regarding CABAL server-side stuff. Few months later, I've got in touch with [Go](https://golang.org/) language and I thought: why not continuing work with emulator? After all, it's just a hobby project... However, Minerva have some weak spots due it's design, so I've ended up writing server emulator from scratch using Go language.
