@@ -2,8 +2,6 @@
 
 ---
 
-[TOC]
-
 ### 0. Requirements
 
 * A computer with Go supported operating system (Windows, Linux or OS X)
@@ -28,7 +26,7 @@ First of all, there might be a few questions:
 *Do I need to install Git?*
 *Which branch I should clone?*
 
-To clone repository, you do not need to have a Git client. You can just navigate to [branches](https://bitbucket.org/ubis/freya/downloads/?tab=branches) and download the branch you want.
+To clone repository, you do not need to have a Git client. You can just navigate to [branches](https://github.com/ubis/Freya/branches) and download the branch you want.
 
 There is no stable branch, at the moment. ```Development``` branch is main, active branch. You should always download this branch.
 
@@ -87,4 +85,4 @@ You could also download a raw MariaDB installation file from [here](https://mari
 
 **Note: MariaDB is a fork of MySQL**. For now, both are compatible. You could use MySQL instead of MariaDB.
 
-Thats it! Now head over to [Restoring database](https://bitbucket.org/ubis/freya/wiki/Restoring%20database) page.
+Thats it! Now head over to [Restoring database](https://github.com/ubis/Freya/wiki/Restoring-database) page.
