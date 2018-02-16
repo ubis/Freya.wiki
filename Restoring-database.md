@@ -2,11 +2,9 @@
 
 ---
 
-[TOC]
-
 ### 0. Requirements
 
-* Working MariaDB database server (if you do not have one yet, please go back to [Building and installing](https://bitbucket.org/ubis/freya/wiki/Building%20and%20installing) page.
+* Working MariaDB database server (if you do not have one yet, please go back to [Building and installing](https://github.com/ubis/Freya/wiki/Building-and-installing) page.
 * MySQL/MariaDB dabatase manager tool (here only PHPMyAdmin will be covered)
 
 ---
@@ -44,4 +42,4 @@ That is pretty much it. Now you should be able to log in with such details:
 * ID: root (or something else, if you have changed)
 * Password: *your_defined_password*
 
-Now head over to the last step: [Configuration](https://bitbucket.org/ubis/freya/wiki/Configuration) page.
+Now head over to the last step: [Configuration](https://github.com/ubis/Freya/wiki/Configuration) page.
