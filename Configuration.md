@@ -23,3 +23,5 @@ After finishing configuration, you can head over to `project_dir/bin` directory 
 Change ip's in the client configuration(internal.txt or language.enc) and you should be ready to go!
 
 **Note: if something is not working, please check logs.** They are in `project_dir/logs`. You can create issues with attached log files to get help.
+
+**Note2: do not put 127.0.0.1 as IP in your client configuration.** All of the servers are listening on Ip.Any. Use your LAN IP(192.168.xxx.xxx) or similar. 
