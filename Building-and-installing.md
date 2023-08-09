@@ -49,7 +49,7 @@ go build -v -o ./bin/masterserver ./cmd/masterserver
 
 After building has been completed, you should see a bin folder, where all executables are kept.
 
-### 5. Installing MariaDB database
+### 4. Installing MariaDB database
 
 Just download the [XAMPP](https://www.apachefriends.org/index.html) or [WampServer](http://www.wampserver.com/en/) package. Both will work. And they will have PHPMyAdmin installed     aswell which will help you to manage databases.
 
