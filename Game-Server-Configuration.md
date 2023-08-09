@@ -21,7 +21,7 @@ In this section all configuration related to the server is kept. That means here
 
 **Note: There is no listen ip option.** This is because all of the servers are listening on *Ip.Any*.
 
-* ip - even though servers are listening on *Ip.Any*, this ip is used to send to the client. It should be your public aka WAN ip.
+* ip - even though servers are listening on *Ip.Any*, this ip is used to send to the client. It should be your public aka WAN ip. However, if client will be connected via private network, then Freya will push local IP.
 * port - it is listen port which default is `38111`.
 * max_users - it will determine how much players this game server can hold.
 
