@@ -12,6 +12,9 @@
 * Full subpassword management
 * Full character lobby management(create, delete, switch slots)
 * Registration to the MasterServer
+* Able to enter the world and walk incl. map warp support
+* Able to chat in Normal/Trade channels
+* Able to use in-game select server/change channel/select character options
 
 ## MasterServer
 * Multiple GameServer support(both channels and servers)
