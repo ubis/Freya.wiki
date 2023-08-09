@@ -38,3 +38,13 @@ In this section all configuration related to the master server is kept. That mea
 
 * ip - ip of the master server
 * port - port of the master server
+
+### 1. Multi channel/server configuration
+
+Freya supports multi channels as well as multi servers. By default, only first server and first channel configuration file (`project_dir/cfg/gameserver_1_1.ini`) is available. To create another channel server, you need to copy the same configuration file and rename it to `gameserver_1_2.ini` and change listening port.
+
+You can create `gameserver_2_1.ini` to have second server with first channel and etc. However, `[gameX]` section must be set in `MasterServer` with a different game database.
+
+If gameserver is launched without arguments, then it will use `gameserver_1_1` configuration. You need to pass <server_id> <channel_id> to launch anything else. For example, to launch 3 server and 2 channel server:
+ - configuration file - `gameserver_3_2.ini`
+ - server must be launched with these arguments: `bin/gameserver 3 2`
