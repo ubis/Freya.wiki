@@ -4,7 +4,7 @@
 
 ### 0. Requirements
 
-* A computer with Go supported operating system (Windows, Linux or OS X)
+* A computer with Go & Make supported operating system (Windows, Linux or OS X)
 * Ability to use keyboard and mouse*
 * MariaDB database (you can use [XAMPP](https://www.apachefriends.org/index.html) package)
 * CABAL EP8 Client (BR, EU, NA any nation client should work. We use this [client](http://forum.ragezone.com/f459/ep8-repack-prerelease-923613/))
@@ -14,10 +14,15 @@
 
 ---
 
-### 1. Installing Go
+### 1. Installing Go & Makefile
 
 Now I will not show exactly what to do, as it is quite easy. Download Go tools from [here](https://golang.org/dl/).
 You can read more about installation [here](https://golang.org/doc/install).
+
+Though Make is not really required, but it helps to build Freya with just one command.
+Usually Make is available on Unix based OS (Linux inc.), if not, look up to your package manager and install with it.
+
+As for Windows, you could use Windows build [here](https://gnuwin32.sourceforge.net/packages/make.htm) or Cygwin or something else...
 
 ### 2. Cloning repository
 
@@ -30,49 +35,16 @@ To clone repository, you do not need to have a Git client. You can just navigate
 
 There is no stable branch, at the moment. ```Development``` branch is main, active branch. You should always download this branch.
 
-### 3. Setting GOPATH
+### 3. Building Freya
 
-In order to compile Freya, first, you need to set GOPATH to Freya's directory root.
+Now you can start building! Just type `make` while in Freya directory.
 
-#### Windows
-
-To set GOPATH on Windows, you need to run Command Prompt(cmd.exe). Click Start and type 'cmd' (without quotation marks) or press: start_key + r and type: 'cmd' (without quotation marks).
-
-Let's say you have downloaded development branch and unzipped to: ```C:\Users\User\Downloads\Freya``` (in this directory you can see ```src```, ```sql``` folders), so you will need to use this as a GOPATH.
-
-Now type:
+Or, if you do not have Make, you could build servers individually:
 
 ```
-#!bash
-set GOPATH=C:\Users\User\Downloads\Freya
-```
-
-You can also check GOPATH and other stuff with ```go env``` command.
-
-
-#### Linux / OS X
-
-Use the following command: ```export GOPATH=$HOME/Downloads/Freya```.
-
-Also you can verify your new GOPATH with ```go env``` command.
-
-
-### 4. Building Freya
-
-Now you can start building! But first, fetch all required libraries with the following commands:
-
-```
-go get -v loginserver
-go get -v gameserver
-go get -v masterserver
-```
-
-And then, build it:
-
-```
-go install -v loginserver
-go install -v gameserver
-go install -v masterserver
+go build -v -o ./bin/loginserver ./cmd/loginserver
+go build -v -o ./bin/gameserver ./cmd/gameserver
+go build -v -o ./bin/masterserver ./cmd/masterserver
 ```
 
 After building has been completed, you should see a bin folder, where all executables are kept.
