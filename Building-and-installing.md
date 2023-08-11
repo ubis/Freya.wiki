@@ -2,6 +2,8 @@
 
 ---
 
+## You can get pre-built development snaphots [here](https://github.com/ubis/Freya/actions).
+
 ### 0. Requirements
 
 * A computer with Go & Make supported operating system (Windows, Linux or OS X)
