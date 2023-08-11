@@ -20,7 +20,11 @@ At the moment, no. Freya is using MariaDB, which is MySQL compatible.
 
 ## Can you provide compiled binaries?
 
-At the moment, no. You need to compile it by yourself. You can read about building process [here](https://github.com/ubis/Freya/wiki/Building-and-installing).
+Development build snapshots are available in GitHub [Actions](https://github.com/ubis/Freya/actions).
+
+These builds are for Windows/Linux/macOS.
+
+You can also read about building process [here](https://github.com/ubis/Freya/wiki/Building-and-installing).
 
 ## Help! This is not working...
 
