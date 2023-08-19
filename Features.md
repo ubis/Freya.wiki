@@ -7,6 +7,7 @@
 * Registration to the MasterServer
 * Sending server list and connecting to GameServer
 * Double login check
+* Lua scripting support (at the moment only sending messages while in channel select lobby)
 
 ## GameServer
 * Full subpassword management
@@ -15,6 +16,8 @@
 * Able to enter the world and walk incl. map warp support
 * Able to chat in Normal/Trade channels
 * Able to use in-game select server/change channel/select character options
+* Mobs are spawned and walking in first 3 main worlds (Bloody Ice, Desert Scream and Green Despair) 
+* Lua scripting support (able to catch game events and register custom commands, send raw packets to the client)
 
 ## MasterServer
 * Multiple GameServer support(both channels and servers)
