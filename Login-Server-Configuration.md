@@ -30,6 +30,7 @@ In this section all configuration related to the client is kept. That means here
 
 * client_version - it is accepted client version by the server.
 * magic_key - it is accepted client magic key by the server.
+* ignore_client_version - if this is set then client version and magic key checks are skipped.
 * cashweb_url - url of cash shop.
 * cashweb_odc_url - related to cash shop, unknown at the moment.
 * cashweb_charge_url - related to cash shop, unknown at the moment.
@@ -40,5 +41,11 @@ In this section all configuration related to the client is kept. That means here
 
 In this section all configuration related to the master server is kept. That means here you can: change master server's ip and port.
 
-* ip - ip of the master server
-* port - port of the master server
+* ip - ip of the master server.
+* port - port of the master server.
+
+#### Script section
+
+In this section all configuration related to the scripting engine is kept.
+
+* directory - directory where scripts are stored.
