@@ -16,6 +16,8 @@
 * Able to enter the world and walk incl. map warp support
 * Able to chat in Normal/Trade channels
 * Able to use in-game select server/change channel/select character options
+* Almost full inventory/equipment support (able to drop/pick up/equip/un-equip items)
+* Quicklinks(skill bar) support
 * Mobs are spawned and walking in first 3 main worlds (Bloody Ice, Desert Scream and Green Despair) 
 * Lua scripting support (able to catch game events and register custom commands, send raw packets to the client)
 
