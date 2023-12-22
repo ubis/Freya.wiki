@@ -1,4 +1,4 @@
-## Game Server Configuration ##
+## Master Server Configuration ##
 
 ---
 
