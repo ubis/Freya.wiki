@@ -21,8 +21,9 @@ In this section all configuration related to the server is kept. That means here
 
 **Note: There is no listen ip option.** This is because all of the servers are listening on *Ip.Any*.
 
-* ip - even though servers are listening on *Ip.Any*, this ip is used to send to the client. It should be your public aka WAN ip. However, if client will be connected via private network, then Freya will push local IP.
+* ip - even though servers are listening on *Ip.Any*, this ip is used to send to the client. It should be your public aka WAN ip.
 * port - it is listen port which default is `38111`.
+* use_local_ip - if this is set then if the client will be connected from the private network, then Freya will push local IP.
 * max_users - it will determine how much players this game server can hold.
 
 
@@ -31,13 +32,20 @@ In this section all configuration related to the server is kept. That means here
 In this section all configuration related to the server and game settings are kept. That means here you can: change type, rates, etc.
 
 * server_type - this setting determines server's type. For now, only normal type is supported(type = 0).
+* ignore_sub_password - if this is set then sub password expiration is not checked.
 
 #### Master section
 
 In this section all configuration related to the master server is kept. That means here you can: change master server's ip and port.
 
-* ip - ip of the master server
-* port - port of the master server
+* ip - ip of the master server.
+* port - port of the master server.
+
+#### Script section
+
+In this section all configuration related to the scripting engine is kept.
+
+* directory - directory where scripts are stored.
 
 ### 1. Multi channel/server configuration
 
